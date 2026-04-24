@@ -1,0 +1,28 @@
+# Build folders
+Debug/
+Release/
+
+# Compiled files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.su
+
+# IDE files (CubeIDE)
+.cproject
+.project
+.settings/
+.metadata/
+*.launch
+
+# CubeMX generated (optional – but recommended to ignore if you regenerate often)
+# Drivers/     # uncomment if you don't want to commit vendor drivers
+# Middlewares/
+
+# Temporary files
+*~
+*.swp
+*.bak
